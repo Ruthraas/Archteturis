@@ -1,0 +1,39 @@
+{
+  "name": "archteturis",
+  "version": "0.1.0",
+  "description": "A slash-command-first TypeScript framework for building Discord bots with discord.js v14.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "tsx src/testbot/index.ts",
+    "build": "tsc",
+    "start": "node dist/testbot/index.js"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "framework",
+    "slash-commands",
+    "typescript"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.23.2",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
